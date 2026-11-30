@@ -19,3 +19,18 @@ CT Time-Series Dataset
 
 
 ![CS 412 Anomaly Detection Results](ct_contamination_comparison.png)
+
+## 📊 Experimental Results & Key Takeaways
+Across 5 independent runs on the **CT** dataset (`--setting general`), the IMPACT pipeline achieved strong, consistent Area Under the ROC Curve (**AUC**) scores with rapid GPU execution:
+
+| Run | Random Seed | Training Loss (Final) | Runtime | Test AUC |
+| :--- | :---: | :---: | :---: | :---: |
+| Run 1 | `42` | 1.9548 | 11.80s | 0.9226 |
+| Run 2 | `43` | 1.6989 | 3.61s | 0.9268 |
+| Run 3 | `44` | 1.9451 | 3.60s | 0.9076 |
+| Run 4 | `45` | 1.6838 | 3.39s | **0.9289** |
+| Run 5 | `46` | 1.6135 | 3.36s | 0.9013 |
+| **Average ± Std** | — | — | **5.15s ± 3.33s** | **0.9174 ± 0.0110** |
+
+- **High Detection Accuracy:** Achieved a mean **0.9174 AUC** (peaking at **0.9289 AUC**) with low cross-run variance (`±0.0110`), demonstrating reliable separation between normal and anomalous time-series sequences.
+- **Contamination Robustness:** As illustrated in the comparison plot above, IMPACT maintains higher AUC stability under increasing training-set anomaly contamination compared to baseline detectors.
