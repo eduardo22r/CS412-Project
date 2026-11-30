@@ -15,3 +15,5 @@ CT Time-Series Dataset
       ├── 1. Multi-Run IMPACT Training (5 seeds, 10 epochs, 64-dim embeddings)
       ├── 2. Baseline Model Benchmarking
       └── 3. Contamination Stress Testing (evaluating AUC degradation under label noise)
+
+![CS 412 Anomaly Detection Results](ct_contamination_comparison.png)
