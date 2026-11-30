@@ -33,4 +33,4 @@ Across 5 independent runs on the **CT** dataset (`--setting general`), the IMPAC
 | **Average ± Std** | — | — | **5.15s ± 3.33s** | **0.9174 ± 0.0110** |
 
 - **High Detection Accuracy:** Achieved a mean **0.9174 AUC** (peaking at **0.9289 AUC**) with low cross-run variance (`±0.0110`), demonstrating reliable separation between normal and anomalous time-series sequences.
-- **Contamination Robustness:** As illustrated in the comparison plot above, IMPACT maintains higher AUC stability under increasing training-set anomaly contamination compared to baseline detectors.
+- **Contamination Robustness:** As illustrated in the comparison plot above, while MLP Autoencoder and Isolation Forest degrade monotonically as unlabeled training anomalies increase (0% to 10%), IMPACT uniquely gains +5.64% AUC-ROC (0.6700 → 0.7264) by flipping detected contaminants into positive supervision.
